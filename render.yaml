@@ -1,0 +1,6 @@
+services:
+  - type: worker
+    name: active-host-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python active_host_bot.py
